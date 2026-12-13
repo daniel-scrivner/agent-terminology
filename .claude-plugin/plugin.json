@@ -1,0 +1,17 @@
+{
+  "name": "agent-terminology",
+  "description": "Expert vocabulary for UI/UX, game feel, backend systems and agentic engineering, so requests to AI agents are precise and checkable.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Daniel Scrivner"
+  },
+  "homepage": "https://danielscrivner.cv/writing/agent-terminology",
+  "repository": "https://github.com/daniel-scrivner/agent-terminology",
+  "license": "MIT",
+  "keywords": [
+    "terminology",
+    "prompting",
+    "skills",
+    "agents"
+  ]
+}
